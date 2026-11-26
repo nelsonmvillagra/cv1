@@ -1,5 +1,7 @@
 # Ignore everything inside the logs folder
-output/*
+tp1/output/*
+tp2/resultados/
 
 # But do not ignore the .gitkeep file (allowing the folder to be tracked)
-!output/.gitkeep
+!/tp1/output/.gitkeep
+!/tp2/resultados/.gitkeep
